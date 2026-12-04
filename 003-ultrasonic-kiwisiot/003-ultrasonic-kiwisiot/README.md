@@ -305,9 +305,6 @@ Distance: 15.42 cm
 
 ## 💻 Arduino Code
 
-The complete Arduino code is available here:
-
-[View the Arduino Code](code/esp8266-ultrasonic-kiwisiot.ino)
 
 The program uses the ESP8266 Wi-Fi library and the KiwisIoT Arduino library:
 
