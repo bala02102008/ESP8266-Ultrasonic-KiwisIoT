@@ -14,7 +14,7 @@ The dashboard displays the measured distance with the unit **cm**, providing a s
 - Ultrasonic sensor distance measurement
 - Real-time distance visualization
 - Distance measurement in centimeters
-- KiwisIoT IoT dashboard integration
+- KiwisIoT  dashboard integration
 - Wi-Fi-based IoT monitoring
 - Arduino-based IoT project
 - Suitable for student and engineering IoT projects
@@ -134,7 +134,7 @@ The common setup guide is available in the parent `esp8266` directory:
 * Ultrasonic Sensor
 * Arduino IDE
 * KiwisIoT Arduino Library
-* KiwisIoT IoT Dashboard
+* KiwisIoT Dashboard
 * Wi-Fi
 * C++ / Arduino
 
@@ -826,4 +826,4 @@ This project is part of the **KiwisIoT ESP8266 IoT project collection**.
 - [ESP8266 Soil Moisture IoT Project](../008-soil-moisture-kiwisiot/)
 
 
- `LICENSE` file for details.
+
